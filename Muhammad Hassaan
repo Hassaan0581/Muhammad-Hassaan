@@ -1,0 +1,23 @@
+#include <iostream>
+using namespace std;
+int main() {
+cout << "Hello World" <<endl;
+int x, y;
+cin>> x;
+cin>> y;
+if (x>y)
+cout << "greater number is" << x << endl;
+else
+cout << "greater number is" << y << endl;
+
+int sum = x + y;
+cout << "sum:" << sum;
+    return 0;}
+
+int rn;
+float cgpa;
+bool is;
+
+cout << "Enter Roll number" ;
+cin >> rn;
+cout <
